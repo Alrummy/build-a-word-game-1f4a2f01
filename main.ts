@@ -33,6 +33,7 @@ if (existsSync(join(here, 'screenshots'))) cpSync(join(here, 'screenshots'), joi
 // screenshots/ and dossier.json).
 // The entry's angle: chain word-forging with a golden ember multiplier.
 const caps: DossierCaps = {
+  // Word chains are forgeable sparks; the golden ember makes each one count.
   text_max_bytes: 163840,
   screenshots: { max: 4, max_bytes: 262144 },
   game_max_files: 993,
